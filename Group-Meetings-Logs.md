@@ -1,5 +1,4 @@
 What we discussed and accomplished in group meetings
-
 20 September 2023 - We discussed on what kind of project we can build
 27 September 2023 - We decided to build a recipe recommendation android app
 10 October 2023 - We discussed on work allocation and decided who will work on front-end and who will work on back-end
