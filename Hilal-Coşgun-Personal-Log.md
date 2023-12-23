@@ -4,8 +4,8 @@ I installed Android Studio and connected it to the "Reciepasy" repository.
 
 30 October - 6 December :
 I have coded the parts where the user's sign-in and sign-up inputs are validated.
+
 6 - 13 December:
- 
 I have learned how to code RecyclerView and Adapter classes in Android Studio.
 13 - 20 December :
  
